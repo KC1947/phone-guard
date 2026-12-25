@@ -1,4 +1,4 @@
-code=8
-name=2.6
-sha256=e96eae996b35f6a9402e6fca136c3662b2e862837e7710479648e4fafe639f7e
-notes=Asks to extend every 30 minutes between 8 and 9 pm. Warns about very long focus times.
+code=9
+name=2.7
+sha256=48ceddd48b1f1f26e9665a124fb90a359e1c1a486f15b8ff51ba73137c189d56
+notes=Settings, permission and uninstall pages are closed during focus. Block uninstalling is now one tap.
