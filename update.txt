@@ -1,4 +1,4 @@
-code=6
-name=2.4
-sha256=b07267dac2546a0e88c47b6d54d588d10481cce474d7fdb714484a722c73dc86
-notes=Focus now holds during calls. The closing log is folded away.
+code=7
+name=2.5
+sha256=136ce38e46655ed99d09dd80480b35a00c5b3634a48c8a92a1a20de34df7d9e8
+notes=Split screen and the free seconds after opening an app are closed. Focus also holds during calls.
