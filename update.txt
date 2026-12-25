@@ -1,0 +1,4 @@
+code=5
+name=2.3
+sha256=48a6afef17ff33afa337f367632ee9a0fcf1cd0b3ea5db116b7d6f5eedf1ee94
+notes=Adds the Check for updates button.
