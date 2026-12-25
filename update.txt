@@ -1,4 +1,4 @@
-code=7
-name=2.5
-sha256=136ce38e46655ed99d09dd80480b35a00c5b3634a48c8a92a1a20de34df7d9e8
-notes=Split screen and the free seconds after opening an app are closed. Focus also holds during calls.
+code=8
+name=2.6
+sha256=e96eae996b35f6a9402e6fca136c3662b2e862837e7710479648e4fafe639f7e
+notes=Asks to extend every 30 minutes between 8 and 9 pm. Warns about very long focus times.
