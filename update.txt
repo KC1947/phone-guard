@@ -1,4 +1,4 @@
-code=5
-name=2.3
-sha256=48a6afef17ff33afa337f367632ee9a0fcf1cd0b3ea5db116b7d6f5eedf1ee94
-notes=Adds the Check for updates button.
+code=6
+name=2.4
+sha256=b07267dac2546a0e88c47b6d54d588d10481cce474d7fdb714484a722c73dc86
+notes=Focus now holds during calls. The closing log is folded away.
