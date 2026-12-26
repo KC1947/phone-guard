@@ -1,4 +1,4 @@
-code=10
-name=2.8
-sha256=9d1129d078664d2e34f225b3cce1fb3ceabf2cb7b55c490f34c5e97ac1b106cc
-notes=Red screen returns after the phone was idle. More ways to restart, and a diary you can send.
+code=11
+name=2.9
+sha256=1c5438eccea8ca7e2ad1835e17e24c26c3e274ece371faaf959d3209cbb0cef0
+notes=Wallpaper mode: Android itself keeps the guard running. Set it under Stay awake.
