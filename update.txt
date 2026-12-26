@@ -1,4 +1,4 @@
-code=9
-name=2.7
-sha256=48ceddd48b1f1f26e9665a124fb90a359e1c1a486f15b8ff51ba73137c189d56
-notes=Settings, permission and uninstall pages are closed during focus. Block uninstalling is now one tap.
+code=10
+name=2.8
+sha256=9d1129d078664d2e34f225b3cce1fb3ceabf2cb7b55c490f34c5e97ac1b106cc
+notes=Red screen returns after the phone was idle. More ways to restart, and a diary you can send.
